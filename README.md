@@ -2,6 +2,7 @@
 
 [![Projects](https://img.shields.io/badge/Projects-50%20Completed-16a34a?style=flat-square)](#-complete-50-project-index)
 [![Boards](https://img.shields.io/badge/Boards-Arduino%20Uno%20%2B%20ESP32-2563eb?style=flat-square)](#-hardware-kit-bill-of-materials)
+[![Components](https://img.shields.io/badge/Components-Full%2050--Project%20BOM-f59e0b?style=flat-square)](COMPONENTS.md)
 [![QR Code](https://img.shields.io/badge/Scan-Projects%20QR%20Code-0891b2?style=flat-square)](#%EF%B8%8F-kit-poster--projects-qr-code)
 
 A hands-on, step-by-step collection of **50 embedded systems & IoT projects** built with **Arduino Uno** and **ESP32**. Every project includes a dedicated folder with tested Arduino C/C++ firmware (`.ino`), a clean Cirkit Designer wiring diagram, pin-by-pin connections, and verification steps.
@@ -134,6 +135,8 @@ A hands-on, step-by-step collection of **50 embedded systems & IoT projects** bu
 
 ## 🛠️ Hardware Kit (Bill of Materials)
 
+> See [`COMPONENTS.md`](COMPONENTS.md) for the complete kit shopping list and a per-project components breakdown across all 50 projects.
+
 ### 1. Microcontrollers & Prototyping
 | Item | Qty | Notes | Used in Projects |
 | :--- | :---: | :--- | :--- |
@@ -246,6 +249,7 @@ iot-project-kit/
 │   ├── 48-smart-pet-feeder/
 │   ├── 49-smart-classroom-monitor/
 │   └── 50-mini-smart-home/
+├── COMPONENTS.md
 └── README.md
 ```
 
